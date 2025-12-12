@@ -31,7 +31,7 @@ A **Calculadora Ecotrip** permite ao usuário simular o impacto ambiental de uma
 ## 🛠️ Tecnologias Utilizadas
 
 - **Linguagem:**  CSS, JavaScript e HTML5  
-- **Interface:** Web / Mobile / Console  
+- **Interface:** Web / Mobile 
 
 
 ---
