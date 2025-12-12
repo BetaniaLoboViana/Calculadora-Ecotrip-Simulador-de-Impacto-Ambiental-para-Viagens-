@@ -9,10 +9,6 @@ A **Calculadora Ecotrip** é uma aplicação desenvolvida para estimar o impacto
 - [Sobre o Projeto](#sobre-o-projeto)  
 - [Funcionalidades](#funcionalidades)  
 - [Tecnologias Utilizadas](#tecnologias-utilizadas)  
-- [Como Executar](#como-executar)  
-- [Exemplos de Uso](#exemplos-de-uso)  
-- [Contribuições](#contribuições)  
-- [Licença](#licença)
 
 ---
 
@@ -34,22 +30,9 @@ A **Calculadora Ecotrip** permite ao usuário simular o impacto ambiental de uma
 
 ## 🛠️ Tecnologias Utilizadas
 
-- **Linguagem:**  
-- **Frameworks/Bibliotecas:**  
+- **Linguagem:**  CSS, JavaScript e HTML5  
 - **Interface:** Web / Mobile / Console  
 
-*(Preencha conforme o seu projeto.)*
 
 ---
 
-## ▶️ Como Executar
-
-```bash
-# Clone este repositório
-git clone https://github.com/seu-usuario/calculadora-ecotrip.git
-
-# Acesse a pasta
-cd calculadora-ecotrip
-
-# Execute o projeto
-# (adicione aqui o comando específico da tecnologia usada)
